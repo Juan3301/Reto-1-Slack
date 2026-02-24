@@ -11,5 +11,4 @@ Desarrolle la mayoría de ejercicios en clase. Para cada punto cree un programa 
 
 5. Escribir una función que reciba una lista de string y retorne unicamente aquellos elementos que tengan los mismos caracteres. e.g. entrada: `["amor", "roma", "perro"]`, salida `["amor", "roma"]`
 
-6.
-7. En cada ejercicio está la breve explicacion de como se solucionó cada problema.
+En cada ejercicio está la breve explicacion de como se solucionó cada problema.
